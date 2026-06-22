@@ -1,0 +1,12 @@
+From now on, whenever you want to use this project, you need two terminals running:
+
+Terminal 1 (Backend)
+cd /d D:\task-portal-project\project-root\backend
+npm start
+Terminal 2 (Frontend)
+cd /d D:\task-portal-project\project-root\frontend
+npm run dev
+
+Then open:
+
+http://localhost:5173
