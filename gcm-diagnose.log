@@ -1,0 +1,174 @@
+﻿Diagnose log at 2026-06-22T15:26:08Z
+
+AppPath: C:\Program Files\Git\mingw64\bin\git-credential-manager.exe
+InstallDir: C:\Program Files\Git\mingw64\bin\
+Version: 2.6.1+786ab03440ddc82e807a97c0e540f5247e44cec6
+
+------------
+Diagnostic: Environment
+Skipped: False
+Success: True
+Exception: None
+Log:
+OSType: Windows
+OSVersion: 10.0 (build 26200)
+Reading environment variables... OK
+ Variables:
+HOMEPATH=\Users\SANTHOSH KUMAR V
+DriverData=C:\Windows\System32\Drivers\DriverData
+COMPUTERNAME=DESKTOP-CSBT96I
+GIT_TRACE2_PARENT_SID=0d807588-c698-4947-bfbf-bbe7f0895b45
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+TMP=C:\Users\SANTHO~1\AppData\Local\Temp
+PROCESSOR_REVISION=7e05
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+GIT_ASKPASS=c:\Users\SANTHOSH KUMAR V\AppData\Roaming\Code\User\globalStorage\vscode.git\askpass\493597c785d4c5cb\askpass.sh
+USERDOMAIN_ROAMINGPROFILE=DESKTOP-CSBT96I
+TEMP=C:\Users\SANTHO~1\AppData\Local\Temp
+LOCALAPPDATA=C:\Users\SANTHOSH KUMAR V\AppData\Local
+MSYSTEM=MINGW64
+TERM=xterm-256color
+COPILOT_DEBUG_NONCE=663a5bee2083ed5b0417d7b10ed94405
+VSCODE_PYTHON_AUTOACTIVATE_GUARD=1
+COLORTERM=truecolor
+USERDOMAIN=DESKTOP-CSBT96I
+ProgramFiles(x86)=C:\Program Files (x86)
+Path=C:/Program Files/Git/mingw64/libexec/git-core;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\SANTHOSH KUMAR V\bin;c:\Users\SANTHOSH KUMAR V\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\SANTHOSH KUMAR V\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\mongosh-2.8.2-win32-x64\bin;C:\Users\SANTHOSH KUMAR V\AppData\Local\Programs\Python\Python310\Scripts\;C:\Users\SANTHOSH KUMAR V\AppData\Local\Programs\Python\Python310\;C:\Users\SANTHOSH KUMAR V\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\SANTHOSH KUMAR V\AppData\Local\Programs\Python\Python313\;C:\Users\SANTHOSH KUMAR V\AppData\Local\Microsoft\WindowsApps;C:\Users\SANTHOSH KUMAR V\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\RedHat\Podman;C:\Users\SANTHOSH KUMAR V\AppData\Roaming\npm
+TERM_PROGRAM=vscode
+PROCESSOR_LEVEL=6
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 126 Stepping 5, GenuineIntel
+TMPDIR=C:\Users\SANTHO~1\AppData\Local\Temp
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+TERM_PROGRAM_VERSION=1.125.1
+VSCODE_GIT_ASKPASS_MAIN=c:\Users\SANTHOSH KUMAR V\AppData\Roaming\Code\User\globalStorage\vscode.git\askpass\493597c785d4c5cb\askpass-main.js
+PSModulePath=C:\Users\SANTHOSH KUMAR V\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\Windows\system32\WindowsPowerShell\v1.0\Modules
+PUBLIC=C:\Users\Public
+NUMBER_OF_PROCESSORS=8
+CommonProgramFiles=C:\Program Files (x86)\Common Files
+VSCODE_INJECTION=1
+VSCODE_GIT_IPC_HANDLE=\\.\pipe\vscode-git-c741e11aa1-sock
+CHROME_CRASHPAD_PIPE_NAME=\\.\pipe\crashpad_2688_YZBFNTNPPHKZDIAN
+PLINK_PROTOCOL=ssh
+ProgramData=C:\ProgramData
+ProgramW6432=C:\Program Files
+ProgramFiles=C:\Program Files (x86)
+VSCODE_GIT_ASKPASS_NODE=C:\Users\SANTHOSH KUMAR V\AppData\Local\Programs\Microsoft VS Code\Code.exe
+SystemRoot=C:\Windows
+HOME=C:\Users\SANTHOSH KUMAR V
+CommonProgramW6432=C:\Program Files\Common Files
+ZES_ENABLE_SYSMAN=1
+LOGONSERVER=\\DESKTOP-CSBT96I
+GIT_EXEC_PATH=C:/Program Files/Git/mingw64/libexec/git-core
+APPDATA=C:\Users\SANTHOSH KUMAR V\AppData\Roaming
+HOMEDRIVE=C:
+USERNAME=SANTHOSH KUMAR V
+PROCESSOR_ARCHITEW6432=AMD64
+PROCESSOR_ARCHITECTURE=x86
+USERPROFILE=C:\Users\SANTHOSH KUMAR V
+OS=Windows_NT
+ComSpec=C:\Windows\system32\cmd.exe
+SystemDrive=C:
+windir=C:\Windows
+LANG=en_US.UTF-8
+ALLUSERSPROFILE=C:\ProgramData
+
+
+------------
+Diagnostic: File system
+Skipped: False
+Success: True
+Exception: None
+Log:
+Temporary directory is 'C:\Users\SANTHOSH KUMAR V\AppData\Local\Temp\'...
+Checking basic file I/O...
+Writing to temporary file 'C:\Users\SANTHOSH KUMAR V\AppData\Local\Temp\f6884f058a5959f9dc3b8e83'... OK
+Reading from temporary file 'C:\Users\SANTHOSH KUMAR V\AppData\Local\Temp\f6884f058a5959f9dc3b8e83'... OK
+Deleting temporary file 'C:\Users\SANTHOSH KUMAR V\AppData\Local\Temp\f6884f058a5959f9dc3b8e83'... OK
+Testing IFileSystem instance...
+UserHomePath: C:\Users\SANTHOSH KUMAR V
+UserDataDirectoryPath: C:\Users\SANTHOSH KUMAR V\.gcm
+GetCurrentDirectory(): D:\task-portal-project
+
+------------
+Diagnostic: Networking
+Skipped: False
+Success: True
+Exception: None
+Log:
+Checking networking and HTTP stack...
+Creating HTTP client... OK
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com...Sending HEAD request to https://example.com... OK
+ OK
+Acquiring free TCP port... OK
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:54145/... OK
+Waiting for loopback connection... OK
+Writing response... OK
+Waiting for response data... OK
+Loopback connection data OK
+
+------------
+Diagnostic: Git
+Skipped: False
+Success: True
+Exception: None
+Log:
+Getting Git version... OK
+Git version is '2.49.0.windows.1'
+Locating current repository...Git repository at 'D:/task-portal-project/.git'
+ OK
+Listing all Git configuration... OK
+Git configuration:
+file:C:/Program Files/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.required=true
+file:C:/Program Files/Git/etc/gitconfig	http.sslbackend=schannel
+file:C:/Program Files/Git/etc/gitconfig	core.autocrlf=true
+file:C:/Program Files/Git/etc/gitconfig	core.fscache=true
+file:C:/Program Files/Git/etc/gitconfig	core.symlinks=false
+file:C:/Program Files/Git/etc/gitconfig	pull.rebase=false
+file:C:/Program Files/Git/etc/gitconfig	credential.helper=manager
+file:C:/Program Files/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:C:/Program Files/Git/etc/gitconfig	init.defaultbranch=master
+file:C:/Users/SANTHOSH KUMAR V/.gitconfig	user.name=Santhoshkumar0719
+file:C:/Users/SANTHOSH KUMAR V/.gitconfig	user.email=santosanthosh19@gmail.com
+file:C:/Users/SANTHOSH KUMAR V/.gitconfig	credential.helper=manager
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.symlinks=false
+file:.git/config	core.ignorecase=true
+file:.git/config	remote.origin.url=https://github.com/Santhoshkumar0719/task-portal-fullstack.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+
+
+------------
+Diagnostic: Credential storage
+Skipped: False
+Success: True
+Exception: None
+Log:
+ICredentialStore instance is of type: CredentialStore
+Writing test credential... OK
+Reading test credential... OK
+Deleting test credential... OK
+
+------------
+Diagnostic: Microsoft authentication (AAD/MSA)
+Skipped: False
+Success: True
+Exception: None
+Log:
+Broker is not enabled.
+Flow type is: Auto
+Gathering MSAL token cache data... OK
+CacheDirectory: C:\Users\SANTHOSH KUMAR V\AppData\Local\.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\SANTHOSH KUMAR V\AppData\Local\.IdentityService\msal.cache
+Creating cache helper... OK
+Verifying MSAL token cache persistence... OK
+
